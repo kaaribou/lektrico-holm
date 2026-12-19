@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.3.2
+- **Nettoyage du dépôt** : le dossier `custom_components/lametric_holm`, ajouté par erreur (il appartient au dépôt [lametric-holm](https://github.com/kaaribou/lametric-holm)), est retiré. Le dépôt ne contient plus qu'une intégration, comme l'exige la Marketplace (HACS).
+- Aucun changement de fonctionnement.
+
 ## 1.3.1
 - Préparation de l'entrée dans le catalogue de la Marketplace : clés du `manifest.json` remises dans l'ordre attendu par Hassfest et validation automatique (Hassfest et HACS) ; texte d'aide du préfixe corrigé pour passer la validation des traductions.
 - Aucun changement de fonctionnement.
